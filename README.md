@@ -1,4 +1,5 @@
 TrustTrace AI
+
 An Evidence-Grounded Framework for Evaluating Hallucinations and Prompt Injection in Autonomous AI Agents
 <p align="center">
   <strong>Don't just trust the answer. Trace the evidence.</strong>
